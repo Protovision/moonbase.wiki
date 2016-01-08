@@ -1,4 +1,4 @@
-#### moonbase.audio.getAudioChannels( )
+##### moonbase.audio.getAudioChannels( )
 Returns the number of audio channels in output; 2 for stereo, 1 for mono
 
 ### moonbase.audio.getFormat( )
