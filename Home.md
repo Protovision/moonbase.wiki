@@ -1,4 +1,4 @@
-moonbase executes zip files that lua scripts. moonbase exports lua functions, allowing you to: render images, render text, play sounds, and detect mouse and keyboard events.
+moonbase executes zip files that contain lua scripts. moonbase exports lua functions, allowing you to: render images, render text, play sounds, and detect mouse and keyboard events.
 
 As of now, the Makefile only works on Linux, but support is coming soon for Mac and Windows.
 
