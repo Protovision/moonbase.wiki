@@ -14,13 +14,13 @@ Similar to moonbase.video.drawRect except the rectangle is filled in this case
 Returns a normalized number representing the brightness of the window
 
 ##### moonbase.video.getDisplay( )
-Returns a table representing the current display of the window. See _moonbase.displays_ wiki section for details of this table
+Returns a table representing the current display of the window. See _moonbase.video.displays_ wiki section for details of this table
 
 ##### moonbase.video.getDriver( )
 Returns a string representing the current video driver of the window
 
 ##### moonbase.video.getMode( )
-Returns a table representing the current display mode of the window. See _moonbase.displays_ wiki section for details of this table
+Returns a table representing the current display mode of the window. See _moonbase.video.displays_ wiki section for details of this table
 
 ##### moonbase.video.getPosition( )
 Returns an array containing the x and y coordinates of the current position of the window
@@ -59,7 +59,7 @@ Enables or disables full screen mode
 Enables or disables input grabbing for the window
 
 ##### moonbase.video.setMode( mode )
-Sets the mode to use when the window is fullscreen. See _moonbase.displays_ wiki section for details on the format of mode
+Sets the mode to use when the window is fullscreen. See _moonbase.video.displays_ wiki section for details on the format of mode
 
 ##### moonbase.video.setPosition( position )
 Sets the position of the window on the display. _position_ is an array containing the x and y coordinates
