@@ -1,4 +1,5 @@
 The following functions are provided from moonbase.log:
+
 1. moonbase.log.critical
 
 2. moonbase.log.error
