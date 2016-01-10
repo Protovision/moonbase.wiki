@@ -1,9 +1,14 @@
 The following functions are provided from moonbase.log:
 1. moonbase.log.critical
+
 2. moonbase.log.error
+
 3. moonbase.log.warn
+
 4. moonbase.log.info
+
 5. moonbase.log.debug
+
 6. moonbase.log.verbose
 
 Each moonbase.log function accepts a string as it's argument and prints the string prepended with it's logging level name. The function may or may not print depending on the current logging level set from the command-line. 
