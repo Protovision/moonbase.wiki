@@ -2,30 +2,21 @@ moonbase executes zip files that contain lua scripts. moonbase exports lua funct
 
 As of now the following platforms are supported: Linux, Mac
 
-#### Quick start in 10 easy steps
-1. Download source
+#### Quick start in 5 easy steps (assuming it's compiled already)
 
-2. Extract
+1. Create a file named main.lua
 
-3. Go into directory
-
-4. Run make command
-
-5. Go to build/ folder
-
-6. Create a file named main.lua
-
-7. Edit main.lua to contain:
+2. Edit main.lua to contain:
 ```
 moonbase.video.setDrawColor( "0x0000ffff" )
 moonbase.video.clear( )
 ```
 
-8. Create a zip file named game.zip
+3. Create a zip file named game.zip
 
-9. Put main.lua into game.zip
+4. Put main.lua into game.zip
 
-10. Run moonbase executable
+5. Run moonbase executable
 
 
 See the rest of the wiki for documentation on the moonbase engine and library.
