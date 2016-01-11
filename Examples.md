@@ -9,9 +9,9 @@ function moonbase.main()
 		images[i] = moonbase.archive.image( files[i] )
 	end
 	i = 1
-	delay = 3000
 	while true do
 		images[i]:drawBackground()
+		moonbase.yield( 3000 )
 		i = i + 1
 		if i > #images then
 			i = 1
