@@ -2,7 +2,7 @@ moonbase executes zip files that contain lua scripts. moonbase exports lua funct
 
 As of now the following platforms are supported: Linux, Mac
 
-#### Quick start in 5 easy steps (assuming it's compiled already)
+#### Quick start in 5 easy steps (assuming it's already compiled)
 
 1. Create a file named main.lua
 
