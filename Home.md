@@ -17,7 +17,8 @@ As of now the following platforms are supported: Linux, Mac
 
 7. Edit main.lua to contain:
 ```
-print( "hello world" )
+moonbase.video.setDrawColor( "0x0000ffff" )
+moonbase.video.clear( )
 ```
 
 8. Create a zip file named game.zip
