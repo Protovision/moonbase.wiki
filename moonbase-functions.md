@@ -7,8 +7,6 @@ Returns the number of milliseconds since the engine began initialization.
 ##### moonbase.resume( ... )
 This function can only be called during a moonbase.event callback. moonbase.resume resumes execution of moonbase.main from a previous call to moonbase.yield. moonbase.event callbacks will be disabled until the next call to moonbase.yield. Any arguments supplied to this function will be returned from moonbase.yield after moonbase.main resumes. 
 
-Resumes execution of the game coroutine, suspending the engine's execution until moonbase.yield( ) is called. Arguments passed to this function will be returned from the last call to _moonbase.yield_
-
 ##### moonbase.setFps( fps )
 Sets the number of frames per second that the engine executes. The engine's fps is not necessarily the same as the window's refresh rate.
 
