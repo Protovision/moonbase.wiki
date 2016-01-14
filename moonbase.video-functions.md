@@ -50,7 +50,7 @@ Sets the brightness of the window. _brightness_ is a normalized number from 0.0 
 Sets the draw color. _color_ is a string representing the hexadecimal rgba color
 
 ##### moonbase.video.setDriver( driver )
-Sets the video driver to use. _driver_ is a string containing the name of the video driver. Call moonbase.video.restart( ) to apply changes
+Sets the video render driver.  _driver_ is a string containing the name of the video render driver. See the moonbase.video.drivers array for a list of render driver strings. Call moonbase.video.restart( ) to apply changes
 
 ##### moonbase.video.setFullscreen( bool )
 Enables or disables full screen mode
