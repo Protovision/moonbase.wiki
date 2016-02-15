@@ -6,8 +6,7 @@ As of now the following platforms are supported: Linux, Mac
 
 1. Create a file named main.lua
 
-2. Edit main.lua to contain:
-```
+2. Edit main.lua to contain:```
 moonbase.video.setTitle( "BSOD" )
 moonbase.video.setDrawColor( "0x0000ffff" )
 moonbase.video.clear( )
